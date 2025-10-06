@@ -14,7 +14,8 @@ const PORT = process.env.PORT || 5000;
 const allowedOrigins = [
   "https://indore-metro.vercel.app",
   "http://localhost:3000",
-  "http://localhost:5173"
+  "http://localhost:5173",
+  "http://localhost:5174"
 ];
 
 // ✅ Enhanced CORS configuration
